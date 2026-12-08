@@ -1,6 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/purartsapk-ui/Todo/releases/download/v1.0/EveryCine.apk",
-  "novidades": "Primeira versão"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/purartsapk-ui/Todo/releases/download/v1.1/EveryCine.apk",
+  "novidades": "Novo domínio e correção do player",
+  "servidor": "https://redeflixapi.my"
 }
