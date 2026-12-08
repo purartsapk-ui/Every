@@ -2,6 +2,6 @@
   "versionCode": 3,
   "versionName": "1.2",
   "apkUrl": "https://github.com/purartsapk-ui/Every/releases/download/PurArtsFlix/Purarts.apk",
-  "novidades": "Novo domínio e correção do player",
-  "servidor": "https://redeflixapi.my"
+  "novidades": "Correção do servidor e player",
+  "obrigatoria": false
 }
